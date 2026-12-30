@@ -85,6 +85,6 @@ Open a [bug report](../../issues/new?template=bug_report.yml) with your 3DS mode
 - [devkitPro](https://github.com/devkitPro), libctru, citro2d and citro3d
 - Icon and banner: made from the cover of the original 1992 release
 
-This project is MIT (see LICENSE); third-party parts keep their own licenses.
+This project is MIT (see LICENSE); third-party parts keep their own licenses, which are in [licenses](licenses).
 
 Final Fantasy is a trademark of its owners. This is a free fan project, not made, approved or supported by Nintendo, Square Enix or RPGe. **No ROMs or game files are included or shared here.**
