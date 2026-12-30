@@ -62,7 +62,6 @@ Open a [bug report](../../issues/new?template=bug_report.yml) with your 3DS mode
 - [The New Tetris (N64)](https://github.com/MercuryUwU/the-new-tetris-3ds)
 - [GoldenEye 007 (N64)](https://github.com/MercuryUwU/goldeneye-007-3ds)
 - [Beetle Adventure Racing! (N64)](https://github.com/MercuryUwU/beetle-adventure-racing-3ds)
-- [Ogre Battle 64: Person of Lordly Caliber (N64)](https://github.com/MercuryUwU/ogre-battle-64-3ds)
 - [Quest 64 (N64)](https://github.com/MercuryUwU/quest-64-3ds)
 - [Blast Corps (N64)](https://github.com/MercuryUwU/blast-corps-3ds)
 - [Hybrid Heaven (N64)](https://github.com/MercuryUwU/hybrid-heaven-3ds)
