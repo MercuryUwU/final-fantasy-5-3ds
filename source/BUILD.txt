@@ -1,0 +1,26 @@
+Building Final Fantasy V for 3DS
+================================
+You need your own Final Fantasy V ROM with the RPGe English translation 1.1
+(2.5 MB, CRC32 17444605). It is never included.
+
+Toolchain: Python 3, devkitARM (devkitPro) with libctru, citro2d and citro3d, plus makerom and
+bannertool on PATH, and OpenDSP built separately (OPENDSP=its folder, with include/ and lib/).
+
+1. platform/build_3ds.sh ff5 <ROM> <out-dir> makes FinalFantasyV.3dsx and FinalFantasyV.cia:
+   - tools/recomp.py translates the game's 65816 code to C, from the code addresses in
+     games/ff5/entries.txt (made with the PC runner's -prof option).
+   - games/ff5/prepare.sh reads the doors and events of the maps out of the ROM and writes nav.h
+     for the guide. nav.h and the translated code come from the ROM: do not publish them.
+2. PC test build:
+   PANEL=games/ff5/panel.c tools/build_host.sh <ROM> <recomp-dir> <bin> games/ff5/entries.txt
+   then <bin> <ROM> <frames> [-pad FILE] [-shot N DIR] [-save FRAME FILE] [-load FILE] [-panel TAB OUT.ppm] ...
+   (all options are in runtime/main_host.c).
+
+runtime/            the console: cpu.c, ppu.c (picture), apu.c (sound), snes.c (memory, DMA, states),
+                    main_3ds.c (3DS app), panel.c (bottom screen), rpg.c (the look of the map page)
+games/ff5/          this game: panel.c, info.c, guide.c (where to go), guide.txt (its lines, in our own
+                    words), dialog.c (START skips dialogue), tools/ (reads the maps)
+test/               checks of the processor and comparisons with other emulators
+
+Third-party: runtime/lakesnes (LakeSnes, MIT), runtime/font.c (DejaVu Sans Bold, Bitstream Vera
+licence), OpenDSP (BSD-2, built separately).

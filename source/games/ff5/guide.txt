@@ -1,0 +1,137 @@
+# The way through the story, in our own words. One line for each thing to do:
+#   flag | map x y | what to do
+# The flag is the game's own mark that it is done (0-255 at 0A14, 256-511 at 0A34). The guide shows the first line whose
+# flag is not set after the last line that is done; lines with a "-" in front can be done in any order.
+# Maps 0-2 are the world maps. tools/make_nav.py turns this file and the ROM into nav.h.
+306 | 122 27 21 | Look at the fallen meteor
+16  | 122 46 13 | Find who is calling for help
+17  | 17 11 14  | Ride up the valley road
+284 | 22 19 25  | Go into the cave by the sea
+21  | 24 20 10  | Climb onto the pirates' ship
+23  | 31 45 25  | Climb the Wind Shrine
+24  | 31 45 11  | Step on the altar light
+28  | 39 19 22  | Ask Zokk in Tule for a key
+30  | 40 11 19  | Sail to the Torna Canal
+290 | 40 53 34  | Sail on along the canal
+32  | 49 11 39  | Find a dry room in a wreck
+33  | 43 47 25  | Leave the ship graveyard
+35  | 61 31 12  | Climb North Mountain
+36  | 62 15 13  | Go up to the summit
+482 | 97 44 40  | See the king of Worus
+483 | 115 8 3   | Climb the tower of Worus
+42  | 121 18 52 | Go in the meteor at Worus
+45  | 152 53 49 | Karnak: the weapon shop
+46  | 156 10 23 | Meet Cid on the Steamship
+47  | 162 11 24 | Stop the ship's engine
+475 | 145 21 28 | Hurry to the Fire Crystal
+281 | 131 22 43 | Run out of the castle!
+50  | 156 15 24 | See Cid on the Steamship
+51  | 148 18 5  | Find Cid above the tavern
+296 | 167 58 12 | Library: free the stuck shelf
+53  | 168 58 51 | Find Mid in the Library
+54  | 148 18 5  | Tell Cid in the tavern
+55  | 156 10 23 | Go to the Steamship
+56  | 156 15 24 | See Cid and Mid on the ship
+57  | 184 23 42 | Sail to the town of Crescent
+58  | 191 47 15 | Catch the black chocobo
+59  | 0 79 119  | Fly to the Ancient Library
+60  | 199 53 13 | Enter the Quicksand Desert
+61  | 206 36 47 | Cross to the ruined city
+64  | 214 10 9  | Follow the king in the ruins
+65  | 194 10 48 | Pull the lever down below
+67  | 210 28 23 | Look around the old hangar
+68  | 190 28 16 | Take off with the airship
+486 | 0 63 161  | Fly over the ruined city
+70  | 210 28 23 | See Cid and Mid at base
+71  | 122 39 16 | Go to the Tycoon meteor
+73  | 123 21 14 | Take the metal inside
+74  | 210 28 23 | Bring Cid and Mid the metal
+-179 | 221 1 5  | Destroy rocket launchers
+-180 | 221 2 5  | Destroy rocket launchers
+-181 | 221 12 5 | Destroy rocket launchers
+-182 | 221 13 5 | Destroy rocket launchers
+75  | 221 7 4   | Destroy the main cannon
+487 | 220 47 50 | Reach the Earth Crystal
+79  | 123 21 26 | See Cid at Tycoon's meteor
+-83 | 119 17 16 | Wake the Worus meteor
+-80 | 127 18 52 | Wake the Karnak meteor
+-84 | 130 18 48 | Wake the ruins' meteor
+86  | 0 146 115 | Go between the meteors
+85  | 1 0 0     | Use a Tent out in the world
+88  | 226 49 18 | Free your friends below
+69  | 316 30 11 | Escape over the Big Bridge
+91  | 252 45 46 | Sleep at the inn in Rugor
+93  | 253 18 19 | Look at the hole in the sand
+316 | 259 26 36 | Follow the moogle
+301 | 261 38 13 | Follow the moogle home
+302 | 262 47 51 | Talk to the moogle inside
+319 | 262 30 49 | Visit the moogles next door
+95  | 261 36 16 | Find the moogles outside
+96  | 265 35 23 | See the hurt Hiryuu at Bal
+97  | 265 20 36 | Leave Castle Bal by the gate
+98  | 281 36 38 | Walk to the village of Kelb
+100 | 282 16 20 | Visit Kelgar in his house
+165 | 296 31 38 | Pass the bones in the cave
+102 | 294 19 21 | Find the plant in the valley
+103 | 271 44 10 | Bring Cara the plant at Bal
+104 | 272 45 45 | Give it to the Hiryuu on top
+489 | 1 112 101 | Fly to the islet of Guido
+107 | 1 178 163 | Fly to the fleet of King Zeza
+108 | 327 48 19 | Rest in the cabin
+109 | 326 13 44 | Fight on the deck
+110 | 330 14 37 | Take Zeza's submarine
+111 | 331 17 15 | Go into the Barrier Tower
+162 | 338 39 49 | Climb the tower
+490 | 342 16 11 | Break the antenna on top
+!193 | 330 14 35 | Leave the submarine once
+166 | 345 46 27 | Find the button in the cave
+113 | 348 11 19 | See Guido deep in the cave
+114 | 356 13 48 | Go to the Forest of Mua
+492 | 363 37 13 | Find hidden forest paths
+116 | 359 19 25 | Go into the deep forest
+117 | 360 17 22 | Go inside the Elder Tree
+118 | 228 18 55 | Enter Exdeath's castle
+121 | 258 52 12 | Climb to Exdeath
+122 | 72 35 20  | Find Cara on the balcony
+123 | 76 35 31  | Go to the throne room
+496 | 72 32 45  | Leave Castle Tycoon
+125 | 18 32 35  | Find Boco in the sea cave
+127 | 371 32 28 | Cross the antlion's valley
+501 | 348 11 19 | Go down to Guido's cave
+130 | 378 25 47 | Open the Pyramid's door
+131 | 386 43 33 | Take the Pyramid's tablet
+129 | 364 12 25 | Go to the Elder Tree
+381 | 2 87 106  | Go back to the airship
+151 | 322 48 50 | Bring the tablet to Kuzar
+!131 | 322 48 51 | Take 3 weapons, go back
+356 | 387 53 11 | Pull the temple's lever
+142 | 392 15 6  | Win the temple's tablet
+368 | 403 45 34 | Climb both Fork Towers
+143 | 193 57 27 | See Cid at the Catapult
+145 | 421 30 15 | Dive for the trench tablet
+147 | 427 15 24 | Take Istory Falls' tablet
+382 | 2 184 137 | Fly into the hole at Tycoon
+378 | 476 53 14 | Cross the desert in the Cleft
+372 | 493 57 34 | Go past the town and forest
+375 | 497 22 30 | Climb the castle in the Cleft
+376 | 508 39 42 | Go on to the last floor
+415 | 509 30 20 | Walk up to the end
+0   | 509 30 18 | The last battle. Good luck!
+
+# Ways the ROM's lists of doors do not show: from > to | marks (! = not set)
+way | 0 84 79 > 156 8 23 | 42 !56
+way | 343 13 17 > 3 0 0 | 110 !121
+way | 343 13 17 > 4 0 0 | 143
+way | 1 0 0 > 3 0 0 | 490 !121
+way | 3 0 0 > 1 0 0 | 490 !121
+way | 2 0 0 > 4 0 0 | 143
+way | 4 0 0 > 2 0 0 | 143
+way | 2 184 137 > 156 30 10 | 382
+# Doing the right thing at a place has the effect of these events of the game (243: A as the bridge comes by)
+act | 243 53 48 | 1280 1285
+# (115: the way out of the room of the crystal shuts, and opens again once all five pieces are found)
+act | 115 8 15 | 96 713 | !39
+# Floors that come and go: map | the game's events that change them
+mix | 386 | 1463 1464
+# The ladder out of the submarine: the doors back into it are there only while it is docked
+dock | 343 13 12

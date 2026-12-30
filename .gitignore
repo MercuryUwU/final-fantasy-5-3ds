@@ -1,0 +1,8 @@
+*.sfc
+*.smc
+*.srm
+*.state
+nav.h
+rc_*.c
+build/
+__pycache__/
